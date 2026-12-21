@@ -4,6 +4,7 @@ import { useState, useEffect } from "react";
 import Link from "next/link";
 import { FileText, Menu, X } from "lucide-react";
 import { ThemeToggle } from "./ThemeToggle";
+import { BrandLogo } from "./BrandLogo";
 
 const NAV_LINKS = [
   { label: "About", href: "#about" },
@@ -34,13 +35,11 @@ export function Navbar() {
       <div className="max-w-6xl mx-auto px-5 sm:px-8 flex items-center justify-between">
         <a
           href="#top"
-          className="flex items-center gap-2.5 font-bold text-lg tracking-tight text-zinc-950 dark:text-white"
+          className="flex items-center gap-2.5 font-bold text-base sm:text-lg tracking-tight text-zinc-950 dark:text-white"
         >
-          <span className="inline-flex h-8 w-8 items-center justify-center rounded-lg border border-zinc-300 dark:border-zinc-700 bg-zinc-100 dark:bg-zinc-900 font-mono text-xs font-bold text-zinc-950 dark:text-white">
-            SO
-          </span>
+          <BrandLogo className="h-8 w-8 sm:h-9 sm:w-9 shrink-0" />
           <span>
-            Cymone<span className="text-zinc-400 dark:text-zinc-500">.</span>
+            Cymone<span className="text-emerald-500">.</span>
           </span>
         </a>
 

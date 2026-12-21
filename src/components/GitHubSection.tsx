@@ -49,7 +49,7 @@ export function GitHubSection() {
   return (
     <section
       id="github"
-      className="relative py-24 sm:py-28 border-t border-zinc-200 dark:border-zinc-900"
+      className="relative py-16 sm:py-24 lg:py-28 border-t border-zinc-200 dark:border-zinc-900"
     >
       <div className="max-w-6xl mx-auto px-5 sm:px-8">
         <Reveal>

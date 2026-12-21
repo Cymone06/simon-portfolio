@@ -6,7 +6,7 @@ export function HeroSection() {
   return (
     <section
       id="top"
-      className="relative min-h-screen flex items-center pt-28 pb-20 overflow-hidden"
+      className="relative min-h-[100svh] flex items-center pt-24 pb-14 sm:pt-28 sm:pb-20 overflow-hidden"
     >
       {/* Subtle monochrome top spotlight */}
       <div
