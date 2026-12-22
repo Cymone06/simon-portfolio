@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import { WhatsAppButton } from "@/components/WhatsAppButton";
 
 export const metadata: Metadata = {
   metadataBase: new URL(
@@ -38,6 +39,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html lang="en" className="h-full antialiased dark">
       <body className="min-h-full flex flex-col bg-zinc-50 text-zinc-950 dark:bg-[#09090b] dark:text-[#fafafa] selection:bg-zinc-300 dark:selection:bg-zinc-700">
         {children}
+        <WhatsAppButton />
       </body>
     </html>
   );
